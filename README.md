@@ -1,0 +1,1 @@
+# thai-global-stock-pulse
